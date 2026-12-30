@@ -949,6 +949,13 @@ pub fn topics() -> Vec<Topic> {
                     about: "Checks GitHub Actions workflow files, with actionlint's messages."
                 },
                 Project {
+                    name: "blood-anything"
+                    url: "https://github.com/medlabib/bloodanything"
+                    kind: .Program
+                    about: "Incremental migration harness that ports Python, TypeScript, JavaScript, and Go code to Blood via C ABI or WebAssembly bridges, with effect replay, fuzzing, and a five-stage verifier."
+                    skip: .Some("Written in Rust.")
+                },
+                Project {
                     name: "buildpack-blood"
                     url: "https://github.com/jamesward/buildpack-blood"
                     kind: .Program
